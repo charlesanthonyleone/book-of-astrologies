@@ -35,7 +35,7 @@ def calloutize(h):
     def r(m):
         body=m.group(0)
         txt=re.sub('<[^>]+>','',body)[:160]
-        if re.search(r'What this means for you',txt,re.I): return '<div class="callout">'+body+'</div>'
+        if re.search(r'What (?:this|it|it all) means for you',txt,re.I): return '<div class="callout">'+body+'</div>'
         if re.search(r'^\s*(?:\[[^\]]*\]\s*)?(?:Section )?synthesis\b',txt,re.I): return '<div class="callout callout-syn">'+body+'</div>'
         return body
     return re.sub(r'<p>.*?</p>',r,h,flags=re.S)

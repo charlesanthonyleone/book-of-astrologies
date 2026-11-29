@@ -225,3 +225,5 @@ mark{background:rgba(217,183,121,.25);color:var(--gold2);border-radius:2px;paddi
 .st-holds{color:#b7d3a8;border-color:rgba(183,211,168,.35)}.st-corrected{color:#e3b98a;border-color:rgba(227,185,138,.4)}.st-nuanced{color:#9fc6e8;border-color:rgba(159,198,232,.35)}
 @media (max-width:900px){.supplements{grid-template-columns:1fr}.ha-strip ol{grid-template-columns:repeat(4,1fr)}.ha-nav{top:56px}}
 .supp-num{flex:1;aspect-ratio:auto;min-height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 220px at 50% 60%,rgba(217,183,121,.14),transparent 70%)}.supp-num span{font:italic 400 clamp(72px,9vw,128px)/1 var(--serif);color:var(--gold);opacity:.75;letter-spacing:.04em}
+.ha-ledger td.mean{color:#d9d3c4;min-width:280px;line-height:1.5}.ha-ledger th[data-k="4"]{min-width:280px}
+.ha-body .prose td:last-child{line-height:1.55}
