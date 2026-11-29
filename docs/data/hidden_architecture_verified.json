@@ -1,0 +1,453 @@
+{
+ "inputs": {
+  "utc": "1998-10-13 21:25",
+  "lat": 40.3267,
+  "lon": -78.922,
+  "ephemeris": "DE440s",
+  "frame": "apparent geocentric, true ecliptic & equinox of date",
+  "true_obliquity": 23.43735759660676,
+  "nutation_dpsi_arcsec": -9.951039924960556,
+  "GAST_hours": 22.89873305411385,
+  "RAMC": 264.55899581170775
+ },
+ "positions": {
+  "Sun": {
+   "lon": 200.33391,
+   "lat": -2e-05,
+   "dec": -7.94448,
+   "speed": 0.99036,
+   "retro": false,
+   "fmt": "20°20′02″ Libra"
+  },
+  "Moon": {
+   "lon": 127.50996,
+   "lat": -2.00208,
+   "dec": 16.45518,
+   "speed": 12.76923,
+   "retro": false,
+   "fmt": "7°30′36″ Leo"
+  },
+  "Mercury": {
+   "lon": 212.78762,
+   "lat": -0.49937,
+   "dec": -12.90754,
+   "speed": 1.55723,
+   "retro": false,
+   "fmt": "2°47′15″ Scorpio"
+  },
+  "Venus": {
+   "lon": 196.13959,
+   "lat": 1.3092,
+   "dec": -5.13905,
+   "speed": 1.25076,
+   "retro": false,
+   "fmt": "16°08′23″ Libra"
+  },
+  "Mars": {
+   "lon": 153.88572,
+   "lat": 1.37634,
+   "dec": 11.3651,
+   "speed": 0.60734,
+   "retro": false,
+   "fmt": "3°53′09″ Virgo"
+  },
+  "Jupiter": {
+   "lon": 349.70811,
+   "lat": -1.53441,
+   "dec": -5.48615,
+   "speed": -0.09621,
+   "retro": true,
+   "fmt": "19°42′29″ Pisces"
+  },
+  "Saturn": {
+   "lon": 30.94355,
+   "lat": -2.76292,
+   "dec": 9.21005,
+   "speed": -0.07778,
+   "retro": true,
+   "fmt": "0°56′37″ Taurus"
+  },
+  "Uranus": {
+   "lon": 308.82022,
+   "lat": -0.66337,
+   "dec": -18.69271,
+   "speed": -0.00416,
+   "retro": true,
+   "fmt": "8°49′13″ Aquarius"
+  },
+  "Neptune": {
+   "lon": 299.38564,
+   "lat": 0.32476,
+   "dec": -19.96005,
+   "speed": 0.00128,
+   "retro": false,
+   "fmt": "29°23′08″ Capricorn"
+  },
+  "Pluto": {
+   "lon": 246.21437,
+   "lat": 11.5504,
+   "dec": -9.95539,
+   "speed": 0.02963,
+   "retro": false,
+   "fmt": "6°12′52″ Sagittarius"
+  },
+  "ASC": {
+   "lon": 350.64753,
+   "fmt": "20°38′51″ Pisces"
+  },
+  "MC": {
+   "lon": 265.00553,
+   "fmt": "25°00′20″ Sagittarius"
+  },
+  "MeanNode": {
+   "lon": 148.58816,
+   "fmt": "28°35′17″ Leo"
+  },
+  "TrueNode": {
+   "lon": 150.35735,
+   "fmt": "0°21′26″ Virgo"
+  }
+ },
+ "heliocentric": {
+  "Mercury": {
+   "lon": 240.60339,
+   "fmt": "0°36′12″ Sagittarius"
+  },
+  "Venus": {
+   "lon": 190.34269,
+   "fmt": "10°20′34″ Libra"
+  },
+  "Mars": {
+   "lon": 127.82082,
+   "fmt": "7°49′15″ Leo"
+  },
+  "Jupiter": {
+   "lon": 355.58437,
+   "fmt": "25°35′04″ Pisces"
+  },
+  "Saturn": {
+   "lon": 29.80685,
+   "fmt": "29°48′25″ Aries"
+  },
+  "Uranus": {
+   "lon": 311.54822,
+   "fmt": "11°32′54″ Aquarius"
+  },
+  "Neptune": {
+   "lon": 301.25932,
+   "fmt": "1°15′34″ Aquarius"
+  },
+  "Pluto": {
+   "lon": 247.61248,
+   "fmt": "7°36′45″ Sagittarius"
+  },
+  "Earth": {
+   "lon": 20.33961,
+   "fmt": "20°20′23″ Aries"
+  }
+ },
+ "ayanamsa_lahiri": {
+  "mean": 23.840052261717187,
+  "true": 23.837288083960253,
+  "mean_dms": "23°50′24.2″"
+ },
+ "sidereal": {
+  "Sun": {
+   "lon": 176.49662,
+   "fmt": "26°29′48″ Virgo"
+  },
+  "Moon": {
+   "lon": 103.67267,
+   "fmt": "13°40′22″ Cancer"
+  },
+  "Mercury": {
+   "lon": 188.95033,
+   "fmt": "8°57′01″ Libra"
+  },
+  "Venus": {
+   "lon": 172.3023,
+   "fmt": "22°18′08″ Virgo"
+  },
+  "Mars": {
+   "lon": 130.04843,
+   "fmt": "10°02′54″ Leo"
+  },
+  "Jupiter": {
+   "lon": 325.87082,
+   "fmt": "25°52′15″ Aquarius"
+  },
+  "Saturn": {
+   "lon": 7.10626,
+   "fmt": "7°06′23″ Aries"
+  },
+  "ASC": {
+   "lon": 326.81024,
+   "fmt": "26°48′37″ Aquarius"
+  }
+ },
+ "fixed_stars_of_date": {
+  "Regulus (α Leo)": {
+   "lon": 149.8059,
+   "fmt": "29°48′21″ Leo"
+  },
+  "Asellus Borealis (γ Cnc)": {
+   "lon": 127.51711,
+   "fmt": "7°31′02″ Leo"
+  },
+  "Asellus Australis (δ Cnc)": {
+   "lon": 128.70051,
+   "fmt": "8°42′02″ Leo"
+  },
+  "Praesepe (M44 centre)": {
+   "lon": 127.32993,
+   "fmt": "7°19′48″ Leo"
+  },
+  "Praesepe (Swiss sefstars entry, Dec +19°59′)": {
+   "lon": 127.18059,
+   "fmt": "7°10′50″ Leo"
+  },
+  "Shaula (λ Sco)": {
+   "lon": 264.56331,
+   "fmt": "24°33′48″ Sagittarius"
+  }
+ },
+ "eclipses": {
+  "1998-02-26 total": {
+   "greatest_eclipse_utc": "1998-02-26 17:28:23.6",
+   "sun_lon_at_greatest": 337.9128375395951,
+   "sun_lon_at_greatest_fmt": "7°54′46″ Pisces",
+   "conjunction_utc": "1998-02-26 17:26",
+   "lon": 337.9111115517265,
+   "lon_fmt": "7°54′40″ Pisces",
+   "moon_lat_deg": 0.24309604098104054
+  },
+  "1998-08-22 annular": {
+   "greatest_eclipse_utc": "1998-08-22 02:06:07.2",
+   "sun_lon_at_greatest": 148.80002914272146,
+   "sun_lon_at_greatest_fmt": "28°48′00″ Leo",
+   "conjunction_utc": "1998-08-22 02:03",
+   "lon": 148.798005477399,
+   "lon_fmt": "28°47′53″ Leo",
+   "moon_lat_deg": -0.24571145182547188
+  }
+ },
+ "conception_estimate_birth_minus_266d": "1998-01-20",
+ "checks": {
+  "standout": {
+   "Sun": "20°20′02″ Libra",
+   "Saturn": "0°56′37″ Taurus",
+   "TrueNode": "0°21′26″ Virgo",
+   "Neptune": "29°23′08″ Capricorn",
+   "Sid_Venus": "22°18′08″ Virgo",
+   "Sun_from_fall_19Lib": 1.3339083399318952,
+   "Sun_to_Saturn_exalt_21Lib": 0.6660916600681048,
+   "Uranus": "8°49′13″ Aquarius",
+   "Mars": "3°53′09″ Virgo",
+   "Sid_Moon": "13°40′22″ Cancer"
+  },
+  "fixed_cross": {
+   "Saturn sq Moon": 6.566,
+   "Saturn opp Mercury": 1.844,
+   "Uranus opp Moon": 1.31,
+   "Uranus sq Saturn": 7.877,
+   "Uranus sq Mercury": 6.033,
+   "Moon sq Mercury": 4.722
+  },
+  "antiscia": {
+   "Sun": "9°39′58″ Pisces",
+   "Venus": "13°51′37″ Pisces"
+  },
+  "midpoints": {
+   "MC = Venus/Mars": {
+    "midpoint": "25°00′46″ Virgo",
+    "midpoint_far": "25°00′46″ Pisces",
+    "point": "25°00′20″ Sagittarius",
+    "orb_90dial": 0.007
+   },
+   "Sun = Mars/Pluto": {
+    "midpoint": "20°03′00″ Libra",
+    "midpoint_far": "20°03′00″ Aries",
+    "point": "20°20′02″ Libra",
+    "orb_90dial": 0.284
+   },
+   "Moon = ASC/MC": {
+    "midpoint": "7°49′36″ Aquarius",
+    "midpoint_far": "7°49′36″ Leo",
+    "point": "7°30′36″ Leo",
+    "orb_90dial": 0.317
+   },
+   "Moon = Jupiter/MC": {
+    "midpoint": "7°21′25″ Aquarius",
+    "midpoint_far": "7°21′25″ Leo",
+    "point": "7°30′36″ Leo",
+    "orb_90dial": 0.153
+   },
+   "ASC = Mercury/Uranus": {
+    "midpoint": "20°48′14″ Sagittarius",
+    "midpoint_far": "20°48′14″ Gemini",
+    "point": "20°38′51″ Pisces",
+    "orb_90dial": 0.156
+   },
+   "Jupiter = Saturn/Uranus": {
+    "midpoint": "19°52′55″ Virgo",
+    "midpoint_far": "19°52′55″ Pisces",
+    "point": "19°42′29″ Pisces",
+    "orb_90dial": 0.174
+   }
+  },
+  "declination": {
+   "decs": {
+    "Sun": -7.944,
+    "Moon": 16.455,
+    "Mercury": -12.908,
+    "Venus": -5.139,
+    "Mars": 11.365,
+    "Jupiter": -5.486,
+    "Saturn": 9.21,
+    "Uranus": -18.693,
+    "Neptune": -19.96,
+    "Pluto": -9.955
+   },
+   "Venus||Jupiter": 0.347,
+   "Saturn contra Pluto": 0.745,
+   "Venus_Jupiter_longitude_sep": 153.57
+  },
+  "stars": {
+   "TrueNode-Regulus": 0.551,
+   "MeanNode-Regulus": 1.218,
+   "Moon-Praesepe(Swiss entry)": 0.329,
+   "Moon-AsellusBorealis": 0.007,
+   "Moon-Praesepe": 0.18,
+   "MC-Shaula": 0.442
+  },
+  "helio": {
+   "HelioMars": "7°49′15″ Leo",
+   "HelioMars-Moon": 0.311,
+   "HelioSaturn": "29°48′25″ Aries",
+   "HelioSaturn_to_0Taurus": 0.193
+  },
+  "golden_angle": {
+   "GA": 137.50776405003785,
+   "Moon-MC": {
+    "sep": 137.496,
+    "orb": 0.012
+   },
+   "Moon-Jupiter": {
+    "sep": 137.802,
+    "orb": 0.294
+   },
+   "Mercury-ASC": {
+    "sep": 137.86,
+    "orb": 0.352
+   }
+  },
+  "draconic": {
+   "true": {
+    "points": {
+     "ASC": "20°17′25″ Libra",
+     "Jupiter": "19°21′03″ Libra",
+     "Neptune": "29°01′42″ Leo",
+     "Moon": "7°09′09″ Pisces",
+     "Sun": "19°58′36″ Taurus",
+     "MC": "24°38′53″ Cancer"
+    },
+    "DrASC-NatalSun": 0.044,
+    "DrJupiter-NatalSun": 0.983,
+    "DrNeptune-Regulus": 0.778,
+    "DrNeptune-MeanNode": 0.44,
+    "DrNeptune-TrueNode": 1.329,
+    "DrMoon-FebEclipse": 0.76
+   },
+   "mean": {
+    "points": {
+     "ASC": "22°03′34″ Libra",
+     "Jupiter": "21°07′12″ Libra",
+     "Neptune": "0°47′51″ Virgo",
+     "Moon": "8°55′18″ Pisces",
+     "Sun": "21°44′45″ Taurus",
+     "MC": "26°25′03″ Cancer"
+    },
+    "DrASC-NatalSun": 1.725,
+    "DrJupiter-NatalSun": 0.786,
+    "DrNeptune-Regulus": 0.992,
+    "DrNeptune-MeanNode": 2.209,
+    "DrNeptune-TrueNode": 0.44,
+    "DrMoon-FebEclipse": 1.009
+   }
+  },
+  "eclipse_hits": {
+   "AugEcl-MeanNode": 0.212,
+   "AugEcl-TrueNode": 1.557,
+   "AugEcl-Regulus": 1.006,
+   "FebEcl_days_after_conception_estimate": 36.8,
+   "days_AugEcl_to_birth": 52.8
+  },
+  "navamsha64": {
+   "sid_lagna": "26°48′37″ Aquarius",
+   "point_lagna_plus_210": "26°48′37″ Virgo",
+   "sid_sun": "26°29′48″ Virgo",
+   "orb_point": 0.314,
+   "lagna_navamsha_sign": "Gemini",
+   "navamsha64_segment": "26°40′00″ Virgo – 0°00′00″ Libra",
+   "navamsha64_sign": "Virgo",
+   "sun_navamsha_segment": "23°20′00″ Virgo – 26°40′00″ Virgo",
+   "sun_navamsha_sign": "Leo",
+   "sun_short_of_64th_segment_deg": 0.17
+  },
+  "lot_exaltation": {
+   "lot": "19°18′49″ Virgo",
+   "opp_Jupiter_orb": 0.394,
+   "day_chart": true
+  },
+  "septile": {
+   "Neptune-ASC (septile)": {
+    "sep": 51.262,
+    "orb": 0.167
+   },
+   "Venus-ASC (triseptile)": {
+    "sep": 154.508,
+    "orb": 0.222
+   },
+   "Venus-Neptune (biseptile)": {
+    "sep": 103.246,
+    "orb": 0.389
+   }
+  }
+ },
+ "cross_check_swiss_ephemeris_2.10": {
+  "note": "swetest built from github.com/aloistr/swisseph, SE ephemeris files; see swetest_crosscheck.txt",
+  "Sun": 200.3339106,
+  "Moon": 127.5099843,
+  "Mercury": 212.7876264,
+  "Venus": 196.1395925,
+  "Mars": 153.88572,
+  "Jupiter": 349.7081075,
+  "Saturn": 30.9435511,
+  "Uranus": 308.8202154,
+  "Neptune": 299.3856371,
+  "Pluto": 246.2143653,
+  "MeanNode": 148.5854014,
+  "TrueNode_osculating": 150.3542494,
+  "ASC": 350.6488005,
+  "MC": 265.0062146,
+  "Lahiri_sidereal_Sun": 176.4965862,
+  "Helio_Mars": 127.8165676,
+  "Regulus": 149.8058993,
+  "Shaula": 264.563308,
+  "Asellus_Borealis": 127.5171126,
+  "Praesepe_M44_sefstars": 127.180584,
+  "eclipse_1998_02_26_greatest": "17:28:23.6 UT total",
+  "eclipse_1998_08_22_greatest": "02:06:07.2 UT annular"
+ },
+ "corrections_vs_earlier_quick_check": [
+  "True Node is 0°21′ Virgo (osculating; Skyfield and Swiss Ephemeris agree to 0.003°), not 0°09′ Virgo.",
+  "True Node–Regulus orb is 0.55°, not 0.33°.",
+  "Draconic chart (true node): Draconic ASC 20°17′ Libra, 0.04° from the natal Sun (tighter than the 0.17° first reported); Draconic Jupiter 19°21′ Libra, 0.98° (not 0.78°); Draconic Neptune 29°02′ Leo, 0.78° from Regulus and 0.44° from the mean node.",
+  "Draconic Moon 7°09′ Pisces is 0.76° from the 26 Feb 1998 eclipse (not 0.33°).",
+  "The 26 Feb 1998 eclipse was about 37 days after the standard conception estimate (20 Jan 1998), so it is a first-trimester eclipse, not the conception eclipse.",
+  "The 22 Aug 1998 eclipse (28°48′ Leo) is 0.21° from the mean node but 1.0° from Regulus, not on it.",
+  "64th navamsha: the point Lagna+210° (26°48′ Virgo) is 0.31° from the sidereal Sun, but by whole navamsha segments the Sun sits in the 63rd (23°20′–26°40′ Virgo, D9 Leo), 10′ short of the 64th (26°40′ Virgo–0° Libra, D9 Virgo).",
+  "Venus–Jupiter parallel is 0.35°, not 0.33°. Heliocentric Mars is 7°49′ Leo, not 7°48′.",
+  "Fixed cross: the oppositions are tight (Uranus–Moon 1.3°, Saturn–Mercury 1.8°), the squares are wide (4.7°–7.9°), so it is a sign-based cross."
+ ]
+}
