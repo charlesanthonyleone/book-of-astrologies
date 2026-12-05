@@ -68,7 +68,7 @@ if($('#g-grid'))J('data/images.json').then(d=>{const S=Object.fromEntries(d.scho
  let tm;$('#g-q').oninput=()=>{clearTimeout(tm);tm=setTimeout(apply,180)};sel.onchange=apply;apply()});
 if($('#s-res'))J('data/search.json').then(d=>{const S=Object.fromEntries(d.schools.map(s=>[s.n,s]));const sel=$('#s-school');fillSchools(sel,d.schools);const docs=d.docs.map(x=>({...x,l:x.t.toLowerCase(),hl:x.h.toLowerCase()}));const inp=$('#s-q');
  if(qs.get('q'))inp.value=qs.get('q');
- function run(){const q=inp.value.trim().toLowerCase(),s=sel.value;const out=$('#s-res');if(q.length<2){out.innerHTML='';$('#s-status').textContent='Type at least two letters. '+docs.length+' sections across 28 chapters.';return}
+ function run(){const q=inp.value.trim().toLowerCase(),s=sel.value;const out=$('#s-res');if(q.length<2){out.innerHTML='';$('#s-status').textContent='Type at least two letters. '+docs.length+' sections across 29 chapters.';return}
   const terms=q.split(/\s+/).filter(Boolean);const res=[];for(const x of docs){if(s&&x.s!=s)continue;let sc=0,ok=true;for(const w of terms){let c=0,p=-1;while((p=x.l.indexOf(w,p+1))>-1&&c<50)c++;if(!c&&!x.hl.includes(w)){ok=false;break}sc+=c+(x.hl.includes(w)?20:0)}if(ok)res.push([sc,x])}
   res.sort((a,b)=>b[0]-a[0]);const re=new RegExp('('+terms.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
   out.innerHTML=res.slice(0,80).map(([sc,x])=>{const p=Math.max(0,x.l.indexOf(terms[0])-120);const snip=(p?'… ':'')+x.t.slice(p,p+300)+' …';return `<li><a href="school/${S[x.s].slug}.html#${x.id}"><span class="rs">${String(x.s).padStart(2,'0')} · ${esc(S[x.s].school)}</span><h3>${esc(x.h).replace(re,'<mark>$1</mark>')}</h3><p>${esc(snip).replace(re,'<mark>$1</mark>')}</p></a></li>`}).join('');

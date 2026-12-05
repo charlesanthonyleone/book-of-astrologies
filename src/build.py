@@ -2,7 +2,7 @@ import re, os, json, html, glob, unicodedata
 import markdown
 from PIL import Image
 SRC='/workspace/book_of_astrologies/'; D=SRC+'deep/'; OUT='docs/'
-SCHOOLS=["Vedic","Hellenistic","Hebrew","Persian-Arabic","Babylonian","Egyptian","Zoroastrian","Tibetan","Chinese","Buddhist","Mesoamerican","Manichaean","Gnostic-Mandaean","Medieval-Renaissance","Hermetic / Picatrix","Rosicrucian","Golden Dawn","Thelema","Theosophy","Celtic-Norse","Tarot-Qabalah","Uranian","Modern Psychological","Western Sidereal","Jain","Sikh-Punjabi","Yoruba Ifá","Polynesian-Indigenous"]
+SCHOOLS=["Vedic","Hellenistic","Hebrew","Persian-Arabic","Babylonian","Egyptian","Zoroastrian","Tibetan","Chinese","Buddhist","Mesoamerican","Manichaean","Gnostic-Mandaean","Medieval-Renaissance","Hermetic / Picatrix","Rosicrucian","Golden Dawn","Thelema","Theosophy","Celtic-Norse","Tarot-Qabalah","Uranian","Modern Psychological","Western Sidereal","Jain","Sikh-Punjabi","Yoruba Ifá","Polynesian-Indigenous","Astrocartography"]
 def slugify(s):
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+','-',s).strip('-')[:60] or 'x'
@@ -42,10 +42,11 @@ def calloutize(h):
 TPL=open('src/page.html').read()
 def page(title,body,depth,active='',desc=''):
     pre='../'*depth
-    return TPL.replace('{{title}}',esc(title)).replace('{{pre}}',pre).replace('{{body}}',body).replace('{{desc}}',esc(desc or "Charles Leone's Book of Astrologies: 28 schools, one sky.")).replace(f'data-nav="{active}"',f'data-nav="{active}" aria-current="page"')
+    return TPL.replace('{{title}}',esc(title)).replace('{{pre}}',pre).replace('{{body}}',body).replace('{{desc}}',esc(desc or "Charles Leone's Book of Astrologies: 29 schools, one sky.")).replace(f'data-nav="{active}"',f'data-nav="{active}" aria-current="page"')
 chapters=[]; allimgs=[]; timeline=[]; search=[]
-for n in range(1,29):
-    raw=re.sub(r'\]\((?:\.\./|\./)?deep/','](/workspace/book_of_astrologies/deep/',open(f'{SRC}ch/{n:02d}.md').read()); lines=raw.split('\n')
+CHFILE={29:31}
+for n in range(1,len(SCHOOLS)+1):
+    raw=re.sub(r'\]\((?:\.\./|\./)?deep/','](/workspace/book_of_astrologies/deep/',open(f'{SRC}ch/{CHFILE.get(n,n):02d}.md').read()); lines=raw.split('\n')
     title=next((l[2:].strip() for l in lines if l.startswith('# ')),'Uranian Astrology: the Hamburg School')
     title=re.sub(r'^Chapter \d+\s*[—:-]\s*','',title)
     slug=f'{n:02d}-{slugify(SCHOOLS[n-1])}'
@@ -159,9 +160,9 @@ def tochtml(c):
     return '<ol>'+''.join(o)+'</ol>'
 os.makedirs(OUT+'school',exist_ok=True)
 for i,c in enumerate(chapters):
-    prv=chapters[i-1] if i else None; nxt=chapters[i+1] if i<27 else None
+    prv=chapters[i-1] if i else None; nxt=chapters[i+1] if i<len(chapters)-1 else None
     pager=f'<nav class="pager" aria-label="Chapters">{f"<a class=prev href={prv["slug"]}.html><small>Previous</small>{esc(prv["school"])}</a>" if prv else "<span></span>"}{f"<a class=next href={nxt["slug"]}.html><small>Next</small>{esc(nxt["school"])}</a>" if nxt else "<span></span>"}</nav>'
-    hero=f'<header class="ch-hero">{f"<div class=ch-hero-bg style=\"background-image:url(../img/full/{c["cover"]})\"></div>" if c["cover"] else ""}<div class="ch-hero-in wrap"><p class="eyebrow">School {c["n"]:02d} of 28</p><h1>{esc(c["school"])}</h1><p class="ch-title">{esc(c["title"])}</p><p class="ch-meta"><a href="#g-charts">{c["nch"]} charts</a><span>·</span><a href="#g-being">{c["nbe"]} images of you</a></p></div></header>'
+    hero=f'<header class="ch-hero">{f"<div class=ch-hero-bg style=\"background-image:url(../img/full/{c["cover"]})\"></div>" if c["cover"] else ""}<div class="ch-hero-in wrap"><p class="eyebrow">School {c["n"]:02d} of {len(chapters)}</p><h1>{esc(c["school"])}</h1><p class="ch-title">{esc(c["title"])}</p><p class="ch-meta"><a href="#g-charts">{c["nch"]} charts</a><span>·</span><a href="#g-being">{c["nbe"]} images of you</a></p></div></header>'
     data=json.dumps([{'f':r['f'],'cap':r['cap']} for r in c['imgs']],ensure_ascii=False).replace('</','<\\/')
     body=f'{hero}<div class="ch-layout wrap"><aside class="toc" aria-label="Contents"><button class="toc-toggle" aria-expanded="false">Contents</button><div class="toc-in"><p class="toc-k">Contents</p>{tochtml(c)}</div></aside><article class="prose" data-school="{c["n"]}">{c["body"]}{pager}</article></div><script type="application/json" id="imgdata">{data}</script>'
     open(f'{OUT}school/{c["slug"]}.html','w').write(page(c['school']+' · Book of Astrologies',body,1,'schools',c['sub'][:200]))
