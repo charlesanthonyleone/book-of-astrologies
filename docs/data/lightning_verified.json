@@ -1,0 +1,802 @@
+{
+ "positions": {
+  "Sun": {
+   "lon": 200.33390833993192,
+   "lat": -2.0537587590434137e-05
+  },
+  "Moon": {
+   "lon": 127.50995580297844,
+   "lat": -2.0020812368296936
+  },
+  "Mercury": {
+   "lon": 212.78762295621124,
+   "lat": -0.49937173436034793
+  },
+  "Venus": {
+   "lon": 196.139589678994,
+   "lat": 1.309204086503746
+  },
+  "Mars": {
+   "lon": 153.88571857883832,
+   "lat": 1.3763363315687178
+  },
+  "Jupiter": {
+   "lon": 349.70810765275723,
+   "lat": -1.5344148823582386
+  },
+  "Saturn": {
+   "lon": 30.943551297424104,
+   "lat": -2.7629233612658215
+  },
+  "Uranus": {
+   "lon": 308.8202152873148,
+   "lat": -0.6633717020138925
+  },
+  "Neptune": {
+   "lon": 299.3856370605641,
+   "lat": 0.32476419350951363
+  },
+  "Pluto": {
+   "lon": 246.21436521394088,
+   "lat": 11.550404490982775
+  },
+  "TrueNode": {
+   "lon": 150.3542494,
+   "lat": 0.0
+  },
+  "Chiron": {
+   "lon": 229.1587991,
+   "lat": 0
+  },
+  "ASC": {
+   "lon": 350.6488005,
+   "lat": 0
+  },
+  "MC": {
+   "lon": 265.0062146,
+   "lat": 0
+  }
+ },
+ "tnp": {
+  "Cupido": 240.4835802,
+  "Hades": 78.3254867,
+  "Zeus": 183.7339636,
+  "Kronos": 87.9451148,
+  "Apollon": 199.7634955,
+  "Admetos": 49.3807412,
+  "Vulkanus": 110.3840878,
+  "Poseidon": 213.2000036
+ },
+ "asc_mc_check": {
+  "asc_swe": 350.6488005,
+  "asc_own": 350.64753068490467,
+  "mc_swe": 265.0062146,
+  "mc_own": 265.0055314474913
+ },
+ "skyfield_vs_swiss_arcsec": {
+  "Sun": 0.008,
+  "Moon": 0.103,
+  "Mercury": 0.012,
+  "Venus": 0.01,
+  "Mars": 0.005,
+  "Jupiter": 0.001,
+  "Saturn": 0.001,
+  "Uranus": 0.0,
+  "Neptune": 0.0,
+  "Pluto": 0.0
+ },
+ "horizon": {
+  "Sun": {
+   "alt": 12.724442991331392,
+   "az": 247.81621000402296
+  },
+  "Moon": {
+   "alt": -20.466926641977043,
+   "az": 314.1455797308092
+  },
+  "Mercury": {
+   "alt": 16.89458442324158,
+   "az": 235.66228166503703
+  },
+  "Venus": {
+   "alt": 12.23009043738857,
+   "az": 252.28745481259486
+  },
+  "Mars": {
+   "alt": -6.128385718660382,
+   "az": 290.55437672146905
+  },
+  "Jupiter": {
+   "alt": -0.9570066906157038,
+   "az": 96.38749749430498
+  },
+  "Saturn": {
+   "alt": -19.300917296857612,
+   "az": 58.68625487240743
+  },
+  "Uranus": {
+   "alt": 16.634203895531236,
+   "az": 133.8174751872873
+  },
+  "Neptune": {
+   "alt": 20.612343654066677,
+   "az": 142.90831333598254
+  },
+  "Pluto": {
+   "alt": 36.969878846888726,
+   "az": 202.66107680291358
+  }
+ },
+ "sun_events_utc": [
+  [
+   "1998-10-13T11:24:13Z",
+   1
+  ],
+  [
+   "1998-10-13T22:39:01Z",
+   0
+  ],
+  [
+   "1998-10-14T11:25:17Z",
+   1
+  ]
+ ],
+ "jupiter_asc_sep_deg": 0.940692847242758,
+ "jupiter_rise_set_utc": [
+  [
+   "1998-10-13T21:27:03Z",
+   1
+  ],
+  [
+   "1998-10-14T08:53:31Z",
+   0
+  ]
+ ],
+ "moon_phases_utc": [
+  [
+   "1998-09-06T11:21:22Z",
+   "Full"
+  ],
+  [
+   "1998-09-13T01:57:55Z",
+   "LastQ"
+  ],
+  [
+   "1998-09-20T17:01:29Z",
+   "New"
+  ],
+  [
+   "1998-09-28T21:10:51Z",
+   "FirstQ"
+  ],
+  [
+   "1998-10-05T20:11:55Z",
+   "Full"
+  ],
+  [
+   "1998-10-12T11:10:53Z",
+   "LastQ"
+  ],
+  [
+   "1998-10-20T10:09:23Z",
+   "New"
+  ],
+  [
+   "1998-10-28T11:46:08Z",
+   "FirstQ"
+  ],
+  [
+   "1998-11-04T05:18:12Z",
+   "Full"
+  ],
+  [
+   "1998-11-11T00:28:02Z",
+   "LastQ"
+  ]
+ ],
+ "moon_age_days": 23.182994171511382,
+ "last_new_moon": "1998-09-20T17:01:29Z",
+ "elongation": 287.17604746304653,
+ "lunar_day_number": 24,
+ "stars": {
+  "Praesepe": {
+   "lon": 127.180584,
+   "lat": 1.5631188
+  },
+  "AsellusBorealis": {
+   "lon": 127.5171126,
+   "lat": 3.1901073
+  },
+  "AsellusAustralis": {
+   "lon": 128.7005064,
+   "lat": 0.0771266
+  },
+  "Regulus": {
+   "lon": 149.8058993,
+   "lat": 0.4647729
+  },
+  "Antares": {
+   "lon": 249.7387398,
+   "lat": -4.5701305
+  },
+  "Aldebaran": {
+   "lon": 69.7732136,
+   "lat": -5.4670011
+  },
+  "Shaula": {
+   "lon": 264.563308,
+   "lat": -13.7895088
+  },
+  "Castor": {
+   "lon": 110.2206072,
+   "lat": 10.09468
+  }
+ },
+ "moon_vs_stars": {
+  "Praesepe": {
+   "dlon": 0.32937180297844293,
+   "dlat": -3.565200036829694,
+   "sep": 3.5803771433001614
+  },
+  "AsellusBorealis": {
+   "dlon": -0.007156797021565353,
+   "dlat": -5.192188536829693,
+   "sep": 5.192193465305388
+  },
+  "AsellusAustralis": {
+   "dlon": -1.1905505970215557,
+   "dlat": -2.079207836829694,
+   "sep": 2.3958214377917124
+  }
+ },
+ "lahiri_ayanamsa_deg": 23.837322139931928,
+ "nakshatra": {
+  "Sun": {
+   "sid": 176.4965862,
+   "nak": "Chitra",
+   "idx": 14,
+   "pada": 1,
+   "into_pada_deg": 3.163252866666655,
+   "sign_deg": 26.496586199999996,
+   "sign": 5
+  },
+  "Moon": {
+   "sid": 103.67263366304651,
+   "nak": "Pushya",
+   "idx": 8,
+   "pada": 4,
+   "into_pada_deg": 0.33930032971317337,
+   "sign_deg": 13.672633663046511,
+   "sign": 3
+  },
+  "Mercury": {
+   "sid": 188.9503008162793,
+   "nak": "Swati",
+   "idx": 15,
+   "pada": 1,
+   "into_pada_deg": 2.2836341496126344,
+   "sign_deg": 8.95030081627931,
+   "sign": 6
+  },
+  "Venus": {
+   "sid": 172.3022675390621,
+   "nak": "Hasta",
+   "idx": 13,
+   "pada": 4,
+   "into_pada_deg": 2.3022675390620786,
+   "sign_deg": 22.302267539062086,
+   "sign": 5
+  },
+  "Mars": {
+   "sid": 130.0483964389064,
+   "nak": "Magha",
+   "idx": 10,
+   "pada": 4,
+   "into_pada_deg": 0.04839643890638845,
+   "sign_deg": 10.048396438906394,
+   "sign": 4
+  },
+  "Jupiter": {
+   "sid": 325.8707855128253,
+   "nak": "Purva Bhadrapada",
+   "idx": 25,
+   "pada": 2,
+   "into_pada_deg": 2.5374521794919596,
+   "sign_deg": 25.870785512825307,
+   "sign": 10
+  },
+  "Saturn": {
+   "sid": 7.1062291574921765,
+   "nak": "Ashvini",
+   "idx": 1,
+   "pada": 3,
+   "into_pada_deg": 0.4395624908255096,
+   "sign_deg": 7.1062291574921765,
+   "sign": 0
+  },
+  "Uranus": {
+   "sid": 284.98289314738287,
+   "nak": "Shravana",
+   "idx": 22,
+   "pada": 2,
+   "into_pada_deg": 1.6495598140495216,
+   "sign_deg": 14.982893147382867,
+   "sign": 9
+  },
+  "Neptune": {
+   "sid": 275.54831492063215,
+   "nak": "Uttara Ashadha",
+   "idx": 21,
+   "pada": 3,
+   "into_pada_deg": 2.214981587298806,
+   "sign_deg": 5.548314920632151,
+   "sign": 9
+  },
+  "Pluto": {
+   "sid": 222.37704307400895,
+   "nak": "Anuradha",
+   "idx": 17,
+   "pada": 3,
+   "into_pada_deg": 2.3770430740089425,
+   "sign_deg": 12.377043074008952,
+   "sign": 7
+  },
+  "TrueNode": {
+   "sid": 126.51692726006806,
+   "nak": "Magha",
+   "idx": 10,
+   "pada": 2,
+   "into_pada_deg": 3.1835939267347197,
+   "sign_deg": 6.516927260068059,
+   "sign": 4
+  },
+  "ASC": {
+   "sid": 326.81147836006807,
+   "nak": "Purva Bhadrapada",
+   "idx": 25,
+   "pada": 3,
+   "into_pada_deg": 0.1448116934013841,
+   "sign_deg": 26.811478360068065,
+   "sign": 10
+  },
+  "MC": {
+   "sid": 241.1688924600681,
+   "nak": "Mula",
+   "idx": 19,
+   "pada": 1,
+   "into_pada_deg": 1.1688924600680828,
+   "sign_deg": 1.1688924600680934,
+   "sign": 8
+  },
+  "Ketu": {
+   "sid": 306.51692726006803,
+   "nak": "Dhanishta",
+   "idx": 23,
+   "pada": 4,
+   "into_pada_deg": 3.1835939267346833,
+   "sign_deg": 6.51692726006803,
+   "sign": 10
+  }
+ },
+ "nak_occupants": {
+  "Ardra": [],
+  "Vishakha": [],
+  "Jyeshtha": [],
+  "Chitra": [
+   "Sun"
+  ],
+  "Purva Bhadrapada": [
+   "Jupiter",
+   "ASC"
+  ],
+  "Mula": [
+   "MC"
+  ],
+  "Swati": [
+   "Mercury"
+  ],
+  "Pushya": [
+   "Moon"
+  ]
+ },
+ "lagna_pada3_starts_minutes_before_birth": 0.33536103192782285,
+ "lagna_PBh_entered_min": -16.050094540018108,
+ "lagna_PBh_left_min": 15.158007449603726,
+ "lagna_pada2_to_3_min": -0.33536103192782285,
+ "jupiter_dig_bala_virupa": 59.686435717585745,
+ "etruscan_regions": {
+  "Sun": {
+   "az": 247.81621000402296,
+   "alt": 12.724442991331392,
+   "region": 12
+  },
+  "Moon": {
+   "az": 314.1455797308092,
+   "alt": -20.466926641977043,
+   "region": 14
+  },
+  "Mercury": {
+   "az": 235.66228166503703,
+   "alt": 16.89458442324158,
+   "region": 11
+  },
+  "Venus": {
+   "az": 252.28745481259486,
+   "alt": 12.23009043738857,
+   "region": 12
+  },
+  "Mars": {
+   "az": 290.55437672146905,
+   "alt": -6.128385718660382,
+   "region": 13
+  },
+  "Jupiter": {
+   "az": 96.38749749430498,
+   "alt": -0.9570066906157038,
+   "region": 5
+  },
+  "Saturn": {
+   "az": 58.68625487240743,
+   "alt": -19.300917296857612,
+   "region": 3
+  },
+  "Uranus": {
+   "az": 133.8174751872873,
+   "alt": 16.634203895531236,
+   "region": 6
+  },
+  "Neptune": {
+   "az": 142.90831333598254,
+   "alt": 20.612343654066677,
+   "region": 7
+  },
+  "Pluto": {
+   "az": 202.66107680291358,
+   "alt": 36.969878846888726,
+   "region": 10
+  }
+ },
+ "sunrise_az_deg": 99.52461393305593,
+ "hebrew_date": [
+  5759,
+  7,
+  23
+ ],
+ "hebrew_month_name": "Tishri",
+ "hebrew_birthday_2026": [
+  2026,
+  10,
+  4
+ ],
+ "hebrew_rosh_hashana_5759": [
+  1998,
+  9,
+  21
+ ],
+ "age_on_2026_12_04": 28.142946124834868,
+ "long_count_days": 1866817,
+ "long_count": "12.19.5.10.17",
+ "tzolkin": [
+  8,
+  "Caban"
+ ],
+ "tonalpohualli": [
+  8,
+  "Ollin"
+ ],
+ "tonalpohualli_day_number": 177,
+ "lord_of_day": "Tlaloc",
+ "lord_of_night": "Chalchiuhtlicue",
+ "caso_check_13Aug1521_julian": [
+  1,
+  "Coatl"
+ ],
+ "k_awiil_819": {
+  "mod819": 316,
+  "station_mod": 816,
+  "days_since_last_station": 319,
+  "days_to_next": 500
+ },
+ "bazi_day": "Gui-Si",
+ "bazi_year": "Wu-Yin",
+ "bazi_month": "Ren-Xu",
+ "bazi_hour_options": {
+  "clock_EDT_You": "Xin-You",
+  "LMT_Shen": "Geng-Shen"
+ },
+ "thunderbolt_fire_nayin_in_pillars": false,
+ "ming_gua_male_1998": 2,
+ "parkha": {
+  "note": "count 38 (mother 37, own age 0, +1): linear->Zon, single-zigzag->Kham, full-zigzag->Tsin(thunder)"
+ },
+ "zhen_hexagrams_all": [
+  3,
+  16,
+  17,
+  21,
+  24,
+  25,
+  27,
+  32,
+  34,
+  40,
+  42,
+  51,
+  54,
+  55,
+  62
+ ],
+ "hd_gates": [
+  3,
+  4,
+  9,
+  12,
+  19,
+  22,
+  25,
+  27,
+  28,
+  31,
+  34,
+  36,
+  51,
+  52,
+  55,
+  57,
+  59,
+  60,
+  61,
+  62
+ ],
+ "hd_zhen_gates": [
+  3,
+  25,
+  27,
+  34,
+  51,
+  55,
+  62
+ ],
+ "hd_zhen_gate_acts": {
+  "3": [
+   [
+    "P:Saturn",
+    5,
+    [
+     "Kan",
+     "Zhen"
+    ]
+   ]
+  ],
+  "25": [
+   [
+    "D:Moon",
+    3,
+    [
+     "Qian",
+     "Zhen"
+    ]
+   ]
+  ],
+  "27": [
+   [
+    "D:Saturn",
+    1,
+    [
+     "Gen",
+     "Zhen"
+    ]
+   ]
+  ],
+  "34": [
+   [
+    "D:Pluto",
+    6,
+    [
+     "Zhen",
+     "Qian"
+    ]
+   ]
+  ],
+  "51": [
+   [
+    "P:Earth",
+    6,
+    [
+     "Zhen",
+     "Zhen"
+    ]
+   ]
+  ],
+  "55": [
+   [
+    "P:S Node",
+    1,
+    [
+     "Zhen",
+     "Li"
+    ]
+   ],
+   [
+    "D:S Node",
+    3,
+    [
+     "Zhen",
+     "Li"
+    ]
+   ]
+  ],
+  "62": [
+   [
+    "D:Sun",
+    2,
+    [
+     "Zhen",
+     "Gen"
+    ]
+   ]
+  ]
+ },
+ "hd_gate51_acts": [
+  [
+   "P:Earth",
+   20.333908339931895,
+   6
+  ]
+ ],
+ "hd_channels": [
+  [
+   3,
+   60
+  ],
+  [
+   9,
+   52
+  ],
+  [
+   12,
+   22
+  ],
+  [
+   25,
+   51
+  ],
+  [
+   34,
+   57
+  ]
+ ],
+ "gate51_span": [
+  15.125,
+  20.75
+ ],
+ "gate51_earth_into_gate": 5.208908339931895,
+ "ptolemy_thunder_signs": {
+  "Aries": "thunder or hail",
+  "Taurus (following part near Hyades)": "thunder and lightning",
+  "Virgo": "moist and marked by thunder-storms",
+  "Scorpio": "thunder and fire"
+ },
+ "signs": {
+  "Sun": "Libra",
+  "Moon": "Leo",
+  "Mercury": "Scorpio",
+  "Venus": "Libra",
+  "Mars": "Virgo",
+  "Jupiter": "Pisces",
+  "Saturn": "Taurus",
+  "Uranus": "Aquarius",
+  "Neptune": "Capricorn",
+  "Pluto": "Sagittarius",
+  "TrueNode": "Virgo",
+  "Chiron": "Scorpio",
+  "ASC": "Pisces",
+  "MC": "Sagittarius"
+ },
+ "sabian_degree": {
+  "Sun": [
+   "Libra",
+   21
+  ],
+  "Moon": [
+   "Leo",
+   8
+  ],
+  "Mercury": [
+   "Scorpio",
+   3
+  ],
+  "Venus": [
+   "Libra",
+   17
+  ],
+  "Mars": [
+   "Virgo",
+   4
+  ],
+  "Jupiter": [
+   "Pisces",
+   20
+  ],
+  "Saturn": [
+   "Taurus",
+   1
+  ],
+  "Uranus": [
+   "Aquarius",
+   9
+  ],
+  "Neptune": [
+   "Capricorn",
+   30
+  ],
+  "Pluto": [
+   "Sagittarius",
+   7
+  ],
+  "TrueNode": [
+   "Virgo",
+   1
+  ],
+  "Chiron": [
+   "Scorpio",
+   20
+  ],
+  "ASC": [
+   "Pisces",
+   21
+  ],
+  "MC": [
+   "Sagittarius",
+   26
+  ]
+ },
+ "weekday": "Tuesday",
+ "zeus_vulkanus_aspects": {
+  "Zeus": {
+   "Pluto": [
+    [
+     "sextile",
+     2.48
+    ]
+   ]
+  },
+  "Vulkanus": {
+   "Sun": [
+    [
+     "square",
+     0.05
+    ]
+   ],
+   "Jupiter": [
+    [
+     "trine",
+     0.676
+    ]
+   ],
+   "Chiron": [
+    [
+     "trine",
+     1.225
+    ]
+   ],
+   "ASC": [
+    [
+     "trine",
+     0.265
+    ]
+   ],
+   "Apollon": [
+    [
+     "square",
+     0.621
+    ]
+   ]
+  }
+ },
+ "zeus_midpoint": {
+  "mars_mercury_mid": 183.33667076752477,
+  "zeus": 183.7339636,
+  "orb": 0.3972928324752445
+ }
+}
