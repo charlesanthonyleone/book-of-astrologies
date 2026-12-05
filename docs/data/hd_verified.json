@@ -1,0 +1,950 @@
+{
+ "birth_utc": "1998-10-13 21:25:00",
+ "sun_birth": 200.3339083399319,
+ "design_target": 112.3339083399319,
+ "design_utc": "1998-07-15 00:09:11",
+ "design_jd_ut": 2451009.506372634,
+ "days_before": 90.88598725711927,
+ "swiss_design_sun": 112.3339076,
+ "swiss_birth_sun": 200.3339084,
+ "swiss_design_jd": 2451009.506373449,
+ "design_diff_seconds": 0.07044821977615356,
+ "res": {
+  "true:P:Sun": {
+   "lon": 200.3339083399319,
+   "gate": 57,
+   "line": 6,
+   "color": 4,
+   "tone": 3,
+   "base": 1,
+   "swiss_lon": 200.3339084,
+   "swiss_gate": [
+    57,
+    6,
+    4,
+    3,
+    1
+   ],
+   "diff_arcsec": -0.00021624522332786,
+   "agree": true
+  },
+  "true:P:Moon": {
+   "lon": 127.50995580067332,
+   "gate": 31,
+   "line": 6,
+   "color": 6,
+   "tone": 2,
+   "base": 3,
+   "swiss_lon": 127.509958,
+   "swiss_gate": [
+    31,
+    6,
+    6,
+    2,
+    3
+   ],
+   "diff_arcsec": -0.007917576022009598,
+   "agree": true
+  },
+  "true:P:Mercury": {
+   "lon": 212.78762295541773,
+   "gate": 28,
+   "line": 1,
+   "color": 6,
+   "tone": 1,
+   "base": 2,
+   "swiss_lon": 212.7876232,
+   "swiss_gate": [
+    28,
+    1,
+    6,
+    1,
+    2
+   ],
+   "diff_arcsec": -0.0008804962135400274,
+   "agree": true
+  },
+  "true:P:Venus": {
+   "lon": 196.13958968137143,
+   "gate": 57,
+   "line": 2,
+   "color": 1,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 196.1395898,
+   "swiss_gate": [
+    57,
+    2,
+    1,
+    3,
+    5
+   ],
+   "diff_arcsec": -0.00042706287786131725,
+   "agree": true
+  },
+  "true:P:Mars": {
+   "lon": 153.88571858117464,
+   "gate": 59,
+   "line": 5,
+   "color": 1,
+   "tone": 1,
+   "base": 3,
+   "swiss_lon": 153.8857188,
+   "swiss_gate": [
+    59,
+    5,
+    1,
+    1,
+    3
+   ],
+   "diff_arcsec": -0.0007877713073867199,
+   "agree": true
+  },
+  "true:P:Jupiter": {
+   "lon": 349.7081076556114,
+   "gate": 22,
+   "line": 3,
+   "color": 6,
+   "tone": 2,
+   "base": 5,
+   "swiss_lon": 349.7081076,
+   "swiss_gate": [
+    22,
+    3,
+    6,
+    2,
+    5
+   ],
+   "diff_arcsec": 0.0002002010205615079,
+   "agree": true
+  },
+  "true:P:Saturn": {
+   "lon": 30.943551301906545,
+   "gate": 3,
+   "line": 5,
+   "color": 6,
+   "tone": 2,
+   "base": 3,
+   "swiss_lon": 30.9435514,
+   "swiss_gate": [
+    3,
+    5,
+    6,
+    2,
+    3
+   ],
+   "diff_arcsec": -0.0003531364768605272,
+   "agree": true
+  },
+  "true:P:Uranus": {
+   "lon": 308.8202152881008,
+   "gate": 19,
+   "line": 2,
+   "color": 2,
+   "tone": 4,
+   "base": 5,
+   "swiss_lon": 308.8202154,
+   "swiss_gate": [
+    19,
+    2,
+    2,
+    4,
+    5
+   ],
+   "diff_arcsec": -0.0004028370085507049,
+   "agree": true
+  },
+  "true:P:Neptune": {
+   "lon": 299.38563706026287,
+   "gate": 60,
+   "line": 4,
+   "color": 2,
+   "tone": 2,
+   "base": 4,
+   "swiss_lon": 299.3856371,
+   "swiss_gate": [
+    60,
+    4,
+    2,
+    2,
+    4
+   ],
+   "diff_arcsec": -0.00014305367130873492,
+   "agree": true
+  },
+  "true:P:Pluto": {
+   "lon": 246.21436522286714,
+   "gate": 9,
+   "line": 1,
+   "color": 3,
+   "tone": 6,
+   "base": 5,
+   "swiss_lon": 246.2143653,
+   "swiss_gate": [
+    9,
+    1,
+    3,
+    6,
+    5
+   ],
+   "diff_arcsec": -0.00027767827077695983,
+   "agree": true
+  },
+  "true:P:Earth": {
+   "lon": 20.333908339931895,
+   "gate": 51,
+   "line": 6,
+   "color": 4,
+   "tone": 3,
+   "base": 1,
+   "swiss_lon": 20.33390840000004,
+   "swiss_gate": [
+    51,
+    6,
+    4,
+    3,
+    1
+   ],
+   "diff_arcsec": -0.00021624532564601395,
+   "agree": true
+  },
+  "true:P:N Node": {
+   "lon": 150.3542516298165,
+   "gate": 59,
+   "line": 1,
+   "color": 2,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 150.3542494,
+   "swiss_gate": [
+    59,
+    1,
+    2,
+    3,
+    5
+   ],
+   "diff_arcsec": 0.008027339458749339,
+   "agree": true
+  },
+  "true:P:S Node": {
+   "lon": 330.35425162981653,
+   "gate": 55,
+   "line": 1,
+   "color": 2,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 330.35424939999996,
+   "swiss_gate": [
+    55,
+    1,
+    2,
+    3,
+    5
+   ],
+   "diff_arcsec": 0.008027339663385646,
+   "agree": true
+  },
+  "true:D:Sun": {
+   "lon": 112.3339083395873,
+   "gate": 62,
+   "line": 2,
+   "color": 5,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 112.3339076,
+   "swiss_gate": [
+    62,
+    2,
+    5,
+    1,
+    5
+   ],
+   "diff_arcsec": 0.0026625142027114634,
+   "agree": true
+  },
+  "true:D:Moon": {
+   "lon": 0.8277228504167563,
+   "gate": 25,
+   "line": 3,
+   "color": 5,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 0.8277172,
+   "swiss_gate": [
+    25,
+    3,
+    5,
+    3,
+    5
+   ],
+   "diff_arcsec": 0.020341500362519582,
+   "agree": true
+  },
+  "true:D:Mercury": {
+   "lon": 138.9107867941224,
+   "gate": 4,
+   "line": 1,
+   "color": 1,
+   "tone": 2,
+   "base": 2,
+   "swiss_lon": 138.910786,
+   "swiss_gate": [
+    4,
+    1,
+    1,
+    2,
+    2
+   ],
+   "diff_arcsec": 0.0028588406394192134,
+   "agree": true
+  },
+  "true:D:Venus": {
+   "lon": 84.43475247364712,
+   "gate": 12,
+   "line": 2,
+   "color": 6,
+   "tone": 4,
+   "base": 3,
+   "swiss_lon": 84.4347516,
+   "swiss_gate": [
+    12,
+    2,
+    6,
+    4,
+    3
+   ],
+   "diff_arcsec": 0.0031451296990780975,
+   "agree": true
+  },
+  "true:D:Mars": {
+   "lon": 95.81293058366784,
+   "gate": 52,
+   "line": 3,
+   "color": 1,
+   "tone": 3,
+   "base": 3,
+   "swiss_lon": 95.8129303,
+   "swiss_gate": [
+    52,
+    3,
+    1,
+    3,
+    3
+   ],
+   "diff_arcsec": 0.0010212041388513171,
+   "agree": true
+  },
+  "true:D:Jupiter": {
+   "lon": 358.0443551406397,
+   "gate": 36,
+   "line": 6,
+   "color": 5,
+   "tone": 5,
+   "base": 1,
+   "swiss_lon": 358.044355,
+   "swiss_gate": [
+    36,
+    6,
+    5,
+    5,
+    1
+   ],
+   "diff_arcsec": 0.0005063029675511643,
+   "agree": true
+  },
+  "true:D:Saturn": {
+   "lon": 32.765656804305785,
+   "gate": 27,
+   "line": 1,
+   "color": 5,
+   "tone": 6,
+   "base": 3,
+   "swiss_lon": 32.7656566,
+   "swiss_gate": [
+    27,
+    1,
+    5,
+    6,
+    3
+   ],
+   "diff_arcsec": 0.0007355008506237937,
+   "agree": true
+  },
+  "true:D:Uranus": {
+   "lon": 311.51736289442715,
+   "gate": 19,
+   "line": 5,
+   "color": 1,
+   "tone": 6,
+   "base": 3,
+   "swiss_lon": 311.5173628,
+   "swiss_gate": [
+    19,
+    5,
+    1,
+    6,
+    3
+   ],
+   "diff_arcsec": 0.0003399377419555094,
+   "agree": true
+  },
+  "true:D:Neptune": {
+   "lon": 301.0105010148355,
+   "gate": 60,
+   "line": 5,
+   "color": 6,
+   "tone": 5,
+   "base": 1,
+   "swiss_lon": 301.0105009,
+   "swiss_gate": [
+    60,
+    5,
+    6,
+    5,
+    1
+   ],
+   "diff_arcsec": 0.00041340770167153096,
+   "agree": true
+  },
+  "true:D:Pluto": {
+   "lon": 245.56963902592616,
+   "gate": 34,
+   "line": 6,
+   "color": 5,
+   "tone": 6,
+   "base": 1,
+   "swiss_lon": 245.5696389,
+   "swiss_gate": [
+    34,
+    6,
+    5,
+    6,
+    1
+   ],
+   "diff_arcsec": 0.0004533341893875331,
+   "agree": true
+  },
+  "true:D:Earth": {
+   "lon": 292.3339083395873,
+   "gate": 61,
+   "line": 2,
+   "color": 5,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 292.3339076,
+   "swiss_gate": [
+    61,
+    2,
+    5,
+    1,
+    5
+   ],
+   "diff_arcsec": 0.0026625144073477713,
+   "agree": true
+  },
+  "true:D:N Node": {
+   "lon": 152.06656853955855,
+   "gate": 59,
+   "line": 3,
+   "color": 1,
+   "tone": 3,
+   "base": 3,
+   "swiss_lon": 152.0665667,
+   "swiss_gate": [
+    59,
+    3,
+    1,
+    3,
+    3
+   ],
+   "diff_arcsec": 0.006622410728596151,
+   "agree": true
+  },
+  "true:D:S Node": {
+   "lon": 332.06656853955855,
+   "gate": 55,
+   "line": 3,
+   "color": 1,
+   "tone": 3,
+   "base": 3,
+   "swiss_lon": 332.0665667,
+   "swiss_gate": [
+    55,
+    3,
+    1,
+    3,
+    3
+   ],
+   "diff_arcsec": 0.006622410728596151,
+   "agree": true
+  },
+  "mean:P:Sun": {
+   "lon": 200.3339083399319,
+   "gate": 57,
+   "line": 6,
+   "color": 4,
+   "tone": 3,
+   "base": 1,
+   "swiss_lon": 200.3339084,
+   "swiss_gate": [
+    57,
+    6,
+    4,
+    3,
+    1
+   ],
+   "diff_arcsec": -0.00021624522332786,
+   "agree": true
+  },
+  "mean:P:Moon": {
+   "lon": 127.50995580067332,
+   "gate": 31,
+   "line": 6,
+   "color": 6,
+   "tone": 2,
+   "base": 3,
+   "swiss_lon": 127.509958,
+   "swiss_gate": [
+    31,
+    6,
+    6,
+    2,
+    3
+   ],
+   "diff_arcsec": -0.007917576022009598,
+   "agree": true
+  },
+  "mean:P:Mercury": {
+   "lon": 212.78762295541773,
+   "gate": 28,
+   "line": 1,
+   "color": 6,
+   "tone": 1,
+   "base": 2,
+   "swiss_lon": 212.7876232,
+   "swiss_gate": [
+    28,
+    1,
+    6,
+    1,
+    2
+   ],
+   "diff_arcsec": -0.0008804962135400274,
+   "agree": true
+  },
+  "mean:P:Venus": {
+   "lon": 196.13958968137143,
+   "gate": 57,
+   "line": 2,
+   "color": 1,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 196.1395898,
+   "swiss_gate": [
+    57,
+    2,
+    1,
+    3,
+    5
+   ],
+   "diff_arcsec": -0.00042706287786131725,
+   "agree": true
+  },
+  "mean:P:Mars": {
+   "lon": 153.88571858117464,
+   "gate": 59,
+   "line": 5,
+   "color": 1,
+   "tone": 1,
+   "base": 3,
+   "swiss_lon": 153.8857188,
+   "swiss_gate": [
+    59,
+    5,
+    1,
+    1,
+    3
+   ],
+   "diff_arcsec": -0.0007877713073867199,
+   "agree": true
+  },
+  "mean:P:Jupiter": {
+   "lon": 349.7081076556114,
+   "gate": 22,
+   "line": 3,
+   "color": 6,
+   "tone": 2,
+   "base": 5,
+   "swiss_lon": 349.7081076,
+   "swiss_gate": [
+    22,
+    3,
+    6,
+    2,
+    5
+   ],
+   "diff_arcsec": 0.0002002010205615079,
+   "agree": true
+  },
+  "mean:P:Saturn": {
+   "lon": 30.943551301906545,
+   "gate": 3,
+   "line": 5,
+   "color": 6,
+   "tone": 2,
+   "base": 3,
+   "swiss_lon": 30.9435514,
+   "swiss_gate": [
+    3,
+    5,
+    6,
+    2,
+    3
+   ],
+   "diff_arcsec": -0.0003531364768605272,
+   "agree": true
+  },
+  "mean:P:Uranus": {
+   "lon": 308.8202152881008,
+   "gate": 19,
+   "line": 2,
+   "color": 2,
+   "tone": 4,
+   "base": 5,
+   "swiss_lon": 308.8202154,
+   "swiss_gate": [
+    19,
+    2,
+    2,
+    4,
+    5
+   ],
+   "diff_arcsec": -0.0004028370085507049,
+   "agree": true
+  },
+  "mean:P:Neptune": {
+   "lon": 299.38563706026287,
+   "gate": 60,
+   "line": 4,
+   "color": 2,
+   "tone": 2,
+   "base": 4,
+   "swiss_lon": 299.3856371,
+   "swiss_gate": [
+    60,
+    4,
+    2,
+    2,
+    4
+   ],
+   "diff_arcsec": -0.00014305367130873492,
+   "agree": true
+  },
+  "mean:P:Pluto": {
+   "lon": 246.21436522286714,
+   "gate": 9,
+   "line": 1,
+   "color": 3,
+   "tone": 6,
+   "base": 5,
+   "swiss_lon": 246.2143653,
+   "swiss_gate": [
+    9,
+    1,
+    3,
+    6,
+    5
+   ],
+   "diff_arcsec": -0.00027767827077695983,
+   "agree": true
+  },
+  "mean:P:Earth": {
+   "lon": 20.333908339931895,
+   "gate": 51,
+   "line": 6,
+   "color": 4,
+   "tone": 3,
+   "base": 1,
+   "swiss_lon": 20.33390840000004,
+   "swiss_gate": [
+    51,
+    6,
+    4,
+    3,
+    1
+   ],
+   "diff_arcsec": -0.00021624532564601395,
+   "agree": true
+  },
+  "mean:P:N Node": {
+   "lon": 148.58812994039977,
+   "gate": 29,
+   "line": 5,
+   "color": 3,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 148.5854015,
+   "swiss_gate": [
+    29,
+    5,
+    3,
+    1,
+    5
+   ],
+   "diff_arcsec": 9.822385439201753,
+   "agree": true
+  },
+  "mean:P:S Node": {
+   "lon": 328.58812994039977,
+   "gate": 30,
+   "line": 5,
+   "color": 3,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 328.5854015,
+   "swiss_gate": [
+    30,
+    5,
+    3,
+    1,
+    5
+   ],
+   "diff_arcsec": 9.822385439201753,
+   "agree": true
+  },
+  "mean:D:Sun": {
+   "lon": 112.3339083395873,
+   "gate": 62,
+   "line": 2,
+   "color": 5,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 112.3339076,
+   "swiss_gate": [
+    62,
+    2,
+    5,
+    1,
+    5
+   ],
+   "diff_arcsec": 0.0026625142027114634,
+   "agree": true
+  },
+  "mean:D:Moon": {
+   "lon": 0.8277228504167563,
+   "gate": 25,
+   "line": 3,
+   "color": 5,
+   "tone": 3,
+   "base": 5,
+   "swiss_lon": 0.8277172,
+   "swiss_gate": [
+    25,
+    3,
+    5,
+    3,
+    5
+   ],
+   "diff_arcsec": 0.020341500362519582,
+   "agree": true
+  },
+  "mean:D:Mercury": {
+   "lon": 138.9107867941224,
+   "gate": 4,
+   "line": 1,
+   "color": 1,
+   "tone": 2,
+   "base": 2,
+   "swiss_lon": 138.910786,
+   "swiss_gate": [
+    4,
+    1,
+    1,
+    2,
+    2
+   ],
+   "diff_arcsec": 0.0028588406394192134,
+   "agree": true
+  },
+  "mean:D:Venus": {
+   "lon": 84.43475247364712,
+   "gate": 12,
+   "line": 2,
+   "color": 6,
+   "tone": 4,
+   "base": 3,
+   "swiss_lon": 84.4347516,
+   "swiss_gate": [
+    12,
+    2,
+    6,
+    4,
+    3
+   ],
+   "diff_arcsec": 0.0031451296990780975,
+   "agree": true
+  },
+  "mean:D:Mars": {
+   "lon": 95.81293058366784,
+   "gate": 52,
+   "line": 3,
+   "color": 1,
+   "tone": 3,
+   "base": 3,
+   "swiss_lon": 95.8129303,
+   "swiss_gate": [
+    52,
+    3,
+    1,
+    3,
+    3
+   ],
+   "diff_arcsec": 0.0010212041388513171,
+   "agree": true
+  },
+  "mean:D:Jupiter": {
+   "lon": 358.0443551406397,
+   "gate": 36,
+   "line": 6,
+   "color": 5,
+   "tone": 5,
+   "base": 1,
+   "swiss_lon": 358.044355,
+   "swiss_gate": [
+    36,
+    6,
+    5,
+    5,
+    1
+   ],
+   "diff_arcsec": 0.0005063029675511643,
+   "agree": true
+  },
+  "mean:D:Saturn": {
+   "lon": 32.765656804305785,
+   "gate": 27,
+   "line": 1,
+   "color": 5,
+   "tone": 6,
+   "base": 3,
+   "swiss_lon": 32.7656566,
+   "swiss_gate": [
+    27,
+    1,
+    5,
+    6,
+    3
+   ],
+   "diff_arcsec": 0.0007355008506237937,
+   "agree": true
+  },
+  "mean:D:Uranus": {
+   "lon": 311.51736289442715,
+   "gate": 19,
+   "line": 5,
+   "color": 1,
+   "tone": 6,
+   "base": 3,
+   "swiss_lon": 311.5173628,
+   "swiss_gate": [
+    19,
+    5,
+    1,
+    6,
+    3
+   ],
+   "diff_arcsec": 0.0003399377419555094,
+   "agree": true
+  },
+  "mean:D:Neptune": {
+   "lon": 301.0105010148355,
+   "gate": 60,
+   "line": 5,
+   "color": 6,
+   "tone": 5,
+   "base": 1,
+   "swiss_lon": 301.0105009,
+   "swiss_gate": [
+    60,
+    5,
+    6,
+    5,
+    1
+   ],
+   "diff_arcsec": 0.00041340770167153096,
+   "agree": true
+  },
+  "mean:D:Pluto": {
+   "lon": 245.56963902592616,
+   "gate": 34,
+   "line": 6,
+   "color": 5,
+   "tone": 6,
+   "base": 1,
+   "swiss_lon": 245.5696389,
+   "swiss_gate": [
+    34,
+    6,
+    5,
+    6,
+    1
+   ],
+   "diff_arcsec": 0.0004533341893875331,
+   "agree": true
+  },
+  "mean:D:Earth": {
+   "lon": 292.3339083395873,
+   "gate": 61,
+   "line": 2,
+   "color": 5,
+   "tone": 1,
+   "base": 5,
+   "swiss_lon": 292.3339076,
+   "swiss_gate": [
+    61,
+    2,
+    5,
+    1,
+    5
+   ],
+   "diff_arcsec": 0.0026625144073477713,
+   "agree": true
+  },
+  "mean:D:N Node": {
+   "lon": 153.40088527567548,
+   "gate": 59,
+   "line": 4,
+   "color": 3,
+   "tone": 6,
+   "base": 4,
+   "swiss_lon": 153.3989816,
+   "swiss_gate": [
+    59,
+    4,
+    3,
+    6,
+    4
+   ],
+   "diff_arcsec": 6.8532324316720405,
+   "agree": true
+  },
+  "mean:D:S Node": {
+   "lon": 333.4008852756755,
+   "gate": 55,
+   "line": 4,
+   "color": 3,
+   "tone": 6,
+   "base": 4,
+   "swiss_lon": 333.3989816,
+   "swiss_gate": [
+    55,
+    4,
+    3,
+    6,
+    4
+   ],
+   "diff_arcsec": 6.8532324316720405,
+   "agree": true
+  }
+ }
+}

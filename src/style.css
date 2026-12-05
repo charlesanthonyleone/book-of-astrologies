@@ -227,3 +227,11 @@ mark{background:rgba(217,183,121,.25);color:var(--gold2);border-radius:2px;paddi
 .supp-num{flex:1;aspect-ratio:auto;min-height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(420px 220px at 50% 60%,rgba(217,183,121,.14),transparent 70%)}.supp-num span{font:italic 400 clamp(72px,9vw,128px)/1 var(--serif);color:var(--gold);opacity:.75;letter-spacing:.04em}
 .ha-ledger td.mean{color:#d9d3c4;min-width:280px;line-height:1.5}.ha-ledger th[data-k="4"]{min-width:280px}
 .ha-body .prose td:last-child{line-height:1.55}
+/* human design supplement */
+.supp.wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.supp.wide .supp-img{flex:1.35;aspect-ratio:auto;min-height:260px;border-bottom:0;border-right:1px solid var(--line2)}
+.supp.wide .supp-img img{object-position:50% 50%}
+.supp.wide .supp-body{flex:1;align-self:center;margin-top:0}
+@media(max-width:820px){.supp.wide{flex-direction:column}.supp.wide .supp-img{border-right:0;border-bottom:1px solid var(--line2);min-height:0;aspect-ratio:16/9}.supp.wide .supp-body{margin-top:auto}}
+.hd-strip ol{grid-template-columns:repeat(4,1fr)}
+@media(max-width:700px){.hd-strip ol{grid-template-columns:repeat(2,1fr)}}

@@ -1,0 +1,676 @@
+{
+ "true": {
+  "acts": {
+   "P:Sun": {
+    "lon": 200.3339083399319,
+    "gate": 57,
+    "line": 6,
+    "color": 4,
+    "tone": 3,
+    "base": 1
+   },
+   "P:Earth": {
+    "lon": 20.333908339931895,
+    "gate": 51,
+    "line": 6,
+    "color": 4,
+    "tone": 3,
+    "base": 1
+   },
+   "P:Moon": {
+    "lon": 127.50995580067332,
+    "gate": 31,
+    "line": 6,
+    "color": 6,
+    "tone": 2,
+    "base": 3
+   },
+   "P:N Node": {
+    "lon": 150.3542516298165,
+    "gate": 59,
+    "line": 1,
+    "color": 2,
+    "tone": 3,
+    "base": 5
+   },
+   "P:S Node": {
+    "lon": 330.35425162981653,
+    "gate": 55,
+    "line": 1,
+    "color": 2,
+    "tone": 3,
+    "base": 5
+   },
+   "P:Mercury": {
+    "lon": 212.78762295541773,
+    "gate": 28,
+    "line": 1,
+    "color": 6,
+    "tone": 1,
+    "base": 2
+   },
+   "P:Venus": {
+    "lon": 196.13958968137143,
+    "gate": 57,
+    "line": 2,
+    "color": 1,
+    "tone": 3,
+    "base": 5
+   },
+   "P:Mars": {
+    "lon": 153.88571858117464,
+    "gate": 59,
+    "line": 5,
+    "color": 1,
+    "tone": 1,
+    "base": 3
+   },
+   "P:Jupiter": {
+    "lon": 349.7081076556114,
+    "gate": 22,
+    "line": 3,
+    "color": 6,
+    "tone": 2,
+    "base": 5
+   },
+   "P:Saturn": {
+    "lon": 30.943551301906545,
+    "gate": 3,
+    "line": 5,
+    "color": 6,
+    "tone": 2,
+    "base": 3
+   },
+   "P:Uranus": {
+    "lon": 308.8202152881008,
+    "gate": 19,
+    "line": 2,
+    "color": 2,
+    "tone": 4,
+    "base": 5
+   },
+   "P:Neptune": {
+    "lon": 299.38563706026287,
+    "gate": 60,
+    "line": 4,
+    "color": 2,
+    "tone": 2,
+    "base": 4
+   },
+   "P:Pluto": {
+    "lon": 246.21436522286714,
+    "gate": 9,
+    "line": 1,
+    "color": 3,
+    "tone": 6,
+    "base": 5
+   },
+   "D:Sun": {
+    "lon": 112.3339083395873,
+    "gate": 62,
+    "line": 2,
+    "color": 5,
+    "tone": 1,
+    "base": 5
+   },
+   "D:Earth": {
+    "lon": 292.3339083395873,
+    "gate": 61,
+    "line": 2,
+    "color": 5,
+    "tone": 1,
+    "base": 5
+   },
+   "D:Moon": {
+    "lon": 0.8277228504167563,
+    "gate": 25,
+    "line": 3,
+    "color": 5,
+    "tone": 3,
+    "base": 5
+   },
+   "D:N Node": {
+    "lon": 152.06656853955855,
+    "gate": 59,
+    "line": 3,
+    "color": 1,
+    "tone": 3,
+    "base": 3
+   },
+   "D:S Node": {
+    "lon": 332.06656853955855,
+    "gate": 55,
+    "line": 3,
+    "color": 1,
+    "tone": 3,
+    "base": 3
+   },
+   "D:Mercury": {
+    "lon": 138.9107867941224,
+    "gate": 4,
+    "line": 1,
+    "color": 1,
+    "tone": 2,
+    "base": 2
+   },
+   "D:Venus": {
+    "lon": 84.43475247364712,
+    "gate": 12,
+    "line": 2,
+    "color": 6,
+    "tone": 4,
+    "base": 3
+   },
+   "D:Mars": {
+    "lon": 95.81293058366784,
+    "gate": 52,
+    "line": 3,
+    "color": 1,
+    "tone": 3,
+    "base": 3
+   },
+   "D:Jupiter": {
+    "lon": 358.0443551406397,
+    "gate": 36,
+    "line": 6,
+    "color": 5,
+    "tone": 5,
+    "base": 1
+   },
+   "D:Saturn": {
+    "lon": 32.765656804305785,
+    "gate": 27,
+    "line": 1,
+    "color": 5,
+    "tone": 6,
+    "base": 3
+   },
+   "D:Uranus": {
+    "lon": 311.51736289442715,
+    "gate": 19,
+    "line": 5,
+    "color": 1,
+    "tone": 6,
+    "base": 3
+   },
+   "D:Neptune": {
+    "lon": 301.0105010148355,
+    "gate": 60,
+    "line": 5,
+    "color": 6,
+    "tone": 5,
+    "base": 1
+   },
+   "D:Pluto": {
+    "lon": 245.56963902592616,
+    "gate": 34,
+    "line": 6,
+    "color": 5,
+    "tone": 6,
+    "base": 1
+   }
+  },
+  "gates": {
+   "57": [
+    "P:Sun",
+    "P:Venus"
+   ],
+   "51": [
+    "P:Earth"
+   ],
+   "31": [
+    "P:Moon"
+   ],
+   "59": [
+    "P:N Node",
+    "P:Mars",
+    "D:N Node"
+   ],
+   "55": [
+    "P:S Node",
+    "D:S Node"
+   ],
+   "28": [
+    "P:Mercury"
+   ],
+   "22": [
+    "P:Jupiter"
+   ],
+   "3": [
+    "P:Saturn"
+   ],
+   "19": [
+    "P:Uranus",
+    "D:Uranus"
+   ],
+   "60": [
+    "P:Neptune",
+    "D:Neptune"
+   ],
+   "9": [
+    "P:Pluto"
+   ],
+   "62": [
+    "D:Sun"
+   ],
+   "61": [
+    "D:Earth"
+   ],
+   "25": [
+    "D:Moon"
+   ],
+   "4": [
+    "D:Mercury"
+   ],
+   "12": [
+    "D:Venus"
+   ],
+   "52": [
+    "D:Mars"
+   ],
+   "36": [
+    "D:Jupiter"
+   ],
+   "27": [
+    "D:Saturn"
+   ],
+   "34": [
+    "D:Pluto"
+   ]
+  },
+  "channels": [
+   [
+    3,
+    60
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    12,
+    22
+   ],
+   [
+    25,
+    51
+   ],
+   [
+    34,
+    57
+   ]
+  ],
+  "centers": [
+   "G",
+   "Heart",
+   "Root",
+   "Sacral",
+   "Solar Plexus",
+   "Spleen",
+   "Throat"
+  ],
+  "open_centers": [
+   "Head",
+   "Ajna"
+  ],
+  "components": [
+   [
+    "G",
+    "Heart"
+   ],
+   [
+    "Root",
+    "Sacral",
+    "Spleen"
+   ],
+   [
+    "Solar Plexus",
+    "Throat"
+   ]
+  ],
+  "type": "Manifesting Generator",
+  "authority": "Emotional (Solar Plexus)",
+  "definition": "Triple Split",
+  "profile": "6/2",
+  "throat_motor": true
+ },
+ "mean": {
+  "acts": {
+   "P:Sun": {
+    "lon": 200.3339083399319,
+    "gate": 57,
+    "line": 6,
+    "color": 4,
+    "tone": 3,
+    "base": 1
+   },
+   "P:Earth": {
+    "lon": 20.333908339931895,
+    "gate": 51,
+    "line": 6,
+    "color": 4,
+    "tone": 3,
+    "base": 1
+   },
+   "P:Moon": {
+    "lon": 127.50995580067332,
+    "gate": 31,
+    "line": 6,
+    "color": 6,
+    "tone": 2,
+    "base": 3
+   },
+   "P:N Node": {
+    "lon": 148.58812994039977,
+    "gate": 29,
+    "line": 5,
+    "color": 3,
+    "tone": 1,
+    "base": 5
+   },
+   "P:S Node": {
+    "lon": 328.58812994039977,
+    "gate": 30,
+    "line": 5,
+    "color": 3,
+    "tone": 1,
+    "base": 5
+   },
+   "P:Mercury": {
+    "lon": 212.78762295541773,
+    "gate": 28,
+    "line": 1,
+    "color": 6,
+    "tone": 1,
+    "base": 2
+   },
+   "P:Venus": {
+    "lon": 196.13958968137143,
+    "gate": 57,
+    "line": 2,
+    "color": 1,
+    "tone": 3,
+    "base": 5
+   },
+   "P:Mars": {
+    "lon": 153.88571858117464,
+    "gate": 59,
+    "line": 5,
+    "color": 1,
+    "tone": 1,
+    "base": 3
+   },
+   "P:Jupiter": {
+    "lon": 349.7081076556114,
+    "gate": 22,
+    "line": 3,
+    "color": 6,
+    "tone": 2,
+    "base": 5
+   },
+   "P:Saturn": {
+    "lon": 30.943551301906545,
+    "gate": 3,
+    "line": 5,
+    "color": 6,
+    "tone": 2,
+    "base": 3
+   },
+   "P:Uranus": {
+    "lon": 308.8202152881008,
+    "gate": 19,
+    "line": 2,
+    "color": 2,
+    "tone": 4,
+    "base": 5
+   },
+   "P:Neptune": {
+    "lon": 299.38563706026287,
+    "gate": 60,
+    "line": 4,
+    "color": 2,
+    "tone": 2,
+    "base": 4
+   },
+   "P:Pluto": {
+    "lon": 246.21436522286714,
+    "gate": 9,
+    "line": 1,
+    "color": 3,
+    "tone": 6,
+    "base": 5
+   },
+   "D:Sun": {
+    "lon": 112.3339083395873,
+    "gate": 62,
+    "line": 2,
+    "color": 5,
+    "tone": 1,
+    "base": 5
+   },
+   "D:Earth": {
+    "lon": 292.3339083395873,
+    "gate": 61,
+    "line": 2,
+    "color": 5,
+    "tone": 1,
+    "base": 5
+   },
+   "D:Moon": {
+    "lon": 0.8277228504167563,
+    "gate": 25,
+    "line": 3,
+    "color": 5,
+    "tone": 3,
+    "base": 5
+   },
+   "D:N Node": {
+    "lon": 153.40088527567548,
+    "gate": 59,
+    "line": 4,
+    "color": 3,
+    "tone": 6,
+    "base": 4
+   },
+   "D:S Node": {
+    "lon": 333.4008852756755,
+    "gate": 55,
+    "line": 4,
+    "color": 3,
+    "tone": 6,
+    "base": 4
+   },
+   "D:Mercury": {
+    "lon": 138.9107867941224,
+    "gate": 4,
+    "line": 1,
+    "color": 1,
+    "tone": 2,
+    "base": 2
+   },
+   "D:Venus": {
+    "lon": 84.43475247364712,
+    "gate": 12,
+    "line": 2,
+    "color": 6,
+    "tone": 4,
+    "base": 3
+   },
+   "D:Mars": {
+    "lon": 95.81293058366784,
+    "gate": 52,
+    "line": 3,
+    "color": 1,
+    "tone": 3,
+    "base": 3
+   },
+   "D:Jupiter": {
+    "lon": 358.0443551406397,
+    "gate": 36,
+    "line": 6,
+    "color": 5,
+    "tone": 5,
+    "base": 1
+   },
+   "D:Saturn": {
+    "lon": 32.765656804305785,
+    "gate": 27,
+    "line": 1,
+    "color": 5,
+    "tone": 6,
+    "base": 3
+   },
+   "D:Uranus": {
+    "lon": 311.51736289442715,
+    "gate": 19,
+    "line": 5,
+    "color": 1,
+    "tone": 6,
+    "base": 3
+   },
+   "D:Neptune": {
+    "lon": 301.0105010148355,
+    "gate": 60,
+    "line": 5,
+    "color": 6,
+    "tone": 5,
+    "base": 1
+   },
+   "D:Pluto": {
+    "lon": 245.56963902592616,
+    "gate": 34,
+    "line": 6,
+    "color": 5,
+    "tone": 6,
+    "base": 1
+   }
+  },
+  "gates": {
+   "57": [
+    "P:Sun",
+    "P:Venus"
+   ],
+   "51": [
+    "P:Earth"
+   ],
+   "31": [
+    "P:Moon"
+   ],
+   "29": [
+    "P:N Node"
+   ],
+   "30": [
+    "P:S Node"
+   ],
+   "28": [
+    "P:Mercury"
+   ],
+   "59": [
+    "P:Mars",
+    "D:N Node"
+   ],
+   "22": [
+    "P:Jupiter"
+   ],
+   "3": [
+    "P:Saturn"
+   ],
+   "19": [
+    "P:Uranus",
+    "D:Uranus"
+   ],
+   "60": [
+    "P:Neptune",
+    "D:Neptune"
+   ],
+   "9": [
+    "P:Pluto"
+   ],
+   "62": [
+    "D:Sun"
+   ],
+   "61": [
+    "D:Earth"
+   ],
+   "25": [
+    "D:Moon"
+   ],
+   "55": [
+    "D:S Node"
+   ],
+   "4": [
+    "D:Mercury"
+   ],
+   "12": [
+    "D:Venus"
+   ],
+   "52": [
+    "D:Mars"
+   ],
+   "36": [
+    "D:Jupiter"
+   ],
+   "27": [
+    "D:Saturn"
+   ],
+   "34": [
+    "D:Pluto"
+   ]
+  },
+  "channels": [
+   [
+    3,
+    60
+   ],
+   [
+    9,
+    52
+   ],
+   [
+    12,
+    22
+   ],
+   [
+    25,
+    51
+   ],
+   [
+    34,
+    57
+   ]
+  ],
+  "centers": [
+   "G",
+   "Heart",
+   "Root",
+   "Sacral",
+   "Solar Plexus",
+   "Spleen",
+   "Throat"
+  ],
+  "open_centers": [
+   "Head",
+   "Ajna"
+  ],
+  "components": [
+   [
+    "G",
+    "Heart"
+   ],
+   [
+    "Root",
+    "Sacral",
+    "Spleen"
+   ],
+   [
+    "Solar Plexus",
+    "Throat"
+   ]
+  ],
+  "type": "Manifesting Generator",
+  "authority": "Emotional (Solar Plexus)",
+  "definition": "Triple Split",
+  "profile": "6/2",
+  "throat_motor": true
+ }
+}
