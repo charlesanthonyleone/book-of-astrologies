@@ -2,7 +2,7 @@ import re, os, json, html, glob, unicodedata
 import markdown
 from PIL import Image
 SRC='/workspace/book_of_astrologies/'; D=SRC+'deep/'; OUT='docs/'
-SCHOOLS=["Vedic","Hellenistic","Hebrew","Persian-Arabic","Babylonian","Egyptian","Zoroastrian","Tibetan","Chinese","Buddhist","Mesoamerican","Manichaean","Gnostic-Mandaean","Medieval-Renaissance","Hermetic / Picatrix","Rosicrucian","Golden Dawn","Thelema","Theosophy","Celtic-Norse","Tarot-Qabalah","Uranian","Modern Psychological","Western Sidereal","Jain","Sikh-Punjabi","Yoruba Ifá","Polynesian-Indigenous","Astrocartography"]
+SCHOOLS=["Vedic","Hellenistic","Hebrew","Persian-Arabic","Babylonian","Egyptian","Zoroastrian","Tibetan","Chinese","Buddhist","Mesoamerican","Manichaean","Gnostic-Mandaean","Medieval-Renaissance","Hermetic / Picatrix","Rosicrucian","Golden Dawn","Thelema","Theosophy","Celtic-Norse","Tarot-Qabalah","Uranian","Modern Psychological","Western Sidereal","Jain","Sikh-Punjabi","Yoruba Ifá","Polynesian-Indigenous","Astrocartography","Gene Keys"]
 def slugify(s):
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+','-',s).strip('-')[:60] or 'x'
@@ -42,9 +42,9 @@ def calloutize(h):
 TPL=open('src/page.html').read()
 def page(title,body,depth,active='',desc=''):
     pre='../'*depth
-    return TPL.replace('{{title}}',esc(title)).replace('{{pre}}',pre).replace('{{body}}',body).replace('{{desc}}',esc(desc or "Charles Leone's Book of Astrologies: 29 schools, one sky.")).replace(f'data-nav="{active}"',f'data-nav="{active}" aria-current="page"')
+    return TPL.replace('{{title}}',esc(title)).replace('{{pre}}',pre).replace('{{body}}',body).replace('{{desc}}',esc(desc or "Charles Leone's Book of Astrologies: 30 schools, one sky.")).replace(f'data-nav="{active}"',f'data-nav="{active}" aria-current="page"')
 chapters=[]; allimgs=[]; timeline=[]; search=[]
-CHFILE={29:31}
+CHFILE={29:31,30:32}
 for n in range(1,len(SCHOOLS)+1):
     raw=re.sub(r'\]\((?:\.\./|\./)?deep/','](/workspace/book_of_astrologies/deep/',open(f'{SRC}ch/{CHFILE.get(n,n):02d}.md').read()); lines=raw.split('\n')
     title=next((l[2:].strip() for l in lines if l.startswith('# ')),'Uranian Astrology: the Hamburg School')
